@@ -264,7 +264,7 @@ The place is worth writing down. Clear’s version of an implementation intentio
 
 ### How many habits can you stack?
 
-You’ll see routines of eight or ten habits in a row. They read well and they’re brittle. Add one new habit to one anchor, and add the next when the first happens without thinking. That takes longer than most people expect: see how long it takes to form a habit.
+You’ll see routines of eight or ten habits in a row. They read well and they’re brittle. Add one new habit to one anchor, and add the next when the first happens without thinking. There’s more on this in how many habits to track. That takes longer than most people expect: see how long it takes to form a habit.
 
 ### How Ply uses it
 
@@ -411,9 +411,244 @@ There are other good options. OpenHabitTracker leaves streaks off by default and
 
 We make Ply, so weigh this accordingly. It shows total votes for an identity and counts bounce-backs. Yesterday can be logged until noon, then the record is fixed. Two gaps in a row open a short check based on the table above. There’s no streak number anywhere, and no setting to add one.
 
-If a visible chain is what gets you out of bed, a streak app will suit you better.
+If a visible chain is what gets you out of bed, a streak app will suit you better. We compare the two approaches in Ply and Streaks.
 
 Sources:
 - Silverman, J., & Barasch, A. (2023). On or off track: how (broken) streaks affect consumer decisions. Journal of Consumer Research, 49(6), 1095–1117. https://doi.org/10.1093/jcr/ucac029
 - Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40, 998–1009. https://doi.org/10.1002/ejsp.674
 - Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
+
+## Never miss twice: what to do the day after
+
+Source: https://chaitanyashahare.com/ply/learn/never-miss-twice/ (updated 2026-12-27)
+
+Never miss twice means that if you skip a habit once, you do it the next time, even in a tiny form. One miss is an accident. Two in a row can be the start of a new pattern. The rule is from chapter 16 of Atomic Habits by James Clear, and it replaces “never miss”, which nobody manages.
+
+### What never miss twice means
+
+You’ll miss a day. You’ll be ill, or on a late train, or you’ll just forget. The rule accepts that in advance and asks for one thing: make the next one happen.
+
+It moves the effort to where it helps. Yesterday can’t be fixed. A perfect month is out of your hands by the first bad Tuesday. Tomorrow’s small version is nearly always possible.
+
+### Where the rule comes from
+
+James Clear gives it in chapter 16 of Atomic Habits, as the way to recover when a habit breaks down. In his words, “Missing once is an accident. Missing twice is the start of a new habit.” He wrote about the same idea earlier, in an article on avoiding the second mistake.
+
+It’s advice from an author, and nobody has run a trial of the rule itself that we could find. What research does support is the first half.
+
+### What the research says about one missed day
+
+Phillippa Lally and colleagues followed 96 people building a daily habit over 12 weeks. Missing one opportunity didn’t materially affect how the habit formed. So the day itself costs you very little.
+
+The bigger risk is what you do with it. In seven studies by Jackie Silverman and Alixandra Barasch, people who saw a broken streak were less likely to carry on than people who saw an intact one. The drop was larger when they blamed themselves, and smaller when they could repair the break.
+
+Put together: a miss is cheap, and feeling that you’ve ruined it is expensive.
+
+### How to use it, step by step
+
+- Choose the comeback version now. Decide what the smallest honest version is before you need it. The two-minute rule is the easiest way to find one.
+
+- Do it at the usual moment. Keep the same cue the next day. You’re protecting the link between the moment and the habit.
+
+- Don’t pay it back. No double session to make up for yesterday. Doubling makes the comeback harder, and the comeback is the whole point.
+
+- Record it as a full return. One page counts. If your tracker disagrees, count comebacks on paper.
+
+- If you miss again, change something. Two misses are information. Ask what got in the way and fix that one thing.
+
+### 10 comeback versions for the next day
+
+| You missed | The next day, at least |
+|---|---|
+| Reading before bed | Read one page |
+| A run | Shoes on, walk to the end of the street |
+| The gym | Do one set at home |
+| Meditation | Take three slow breaths, sitting down |
+| Writing | Write one sentence |
+| Language practice | Review three words |
+| Cooking at home | Cook one part of the meal |
+| Journaling | Write the date and one line |
+| Practicing an instrument | Play one chord |
+| An early night | Plug the phone in outside the bedroom |
+
+The habit builder writes yours next to the full habit, so it’s there when you need it.
+
+### What if you’ve already missed twice?
+
+Then the rule has done its other job, which is to tell you something is off. Trying harder rarely fixes it. Look for the cause: you forgot, there was no time, it was too hard, you didn’t feel like it, it stopped feeling worth it, or life happened. The guide to tracking without streaks matches each of these to one fix.
+
+After a week or a month away, the same rule still works. Today is the day after a miss. Do the small version, and leave the lost days out of it. The repetitions you did before still happened.
+
+### Where the rule goes wrong
+
+It becomes a new streak. “I haven’t missed twice since March” is a chain with a longer link. If you miss twice, you’ve missed twice. Come back on the third day.
+
+It becomes permission. Doing a daily habit every other day keeps the letter of the rule. If that’s the honest pace, plan it that way: three set days a week is a good habit.
+
+It’s used on days that need rest. Illness and grief aren’t misses to make up for. Pause the habit, and start again when you’re well.
+
+### Does it work for weekly habits?
+
+Yes, counted in occasions. If you run on Tuesdays and Saturdays and miss Tuesday, Saturday is the one to protect. The gap is longer, so put the small version in your calendar while you remember.
+
+### How Ply uses it
+
+We make Ply, a habit tracker with this rule built in. One gap passes quietly, and your votes stay where they are. Yesterday can still be logged until noon. Two gaps in a row open a short check that asks what got in the way and offers one change. When you return after a gap, Ply counts it as a bounce-back.
+
+Sources:
+- Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
+- Clear, J. The ultimate habit tracker guide. jamesclear.com. https://jamesclear.com/habit-tracker
+- Clear, J. Avoid the second mistake. jamesclear.com. https://jamesclear.com/second-mistake
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40, 998–1009. https://doi.org/10.1002/ejsp.674
+- Silverman, J., & Barasch, A. (2023). On or off track: how (broken) streaks affect consumer decisions. Journal of Consumer Research, 49(6), 1095–1117. https://doi.org/10.1093/jcr/ucac029
+
+## How many habits should you track?
+
+Source: https://chaitanyashahare.com/ply/learn/how-many-habits/ (updated 2026-12-27)
+
+Track one new habit to start with, and no more than three at once. Add the next when the first happens without much thought, which often takes about two months. No study has found a perfect number. This is a judgment based on how much attention a new habit needs and how little most people have spare.
+
+### The short version, by situation
+
+| Where you are | Track | Why |
+|---|---|---|
+| Starting out, or starting again | One | Everything about it still takes a decision |
+| The first one is running by itself | Two | The first has stopped using up your attention |
+| Two are running, or all three are tiny | Three | About as many as you can plan for and notice |
+| You want to track ten | The one that matters most | You can keep a list of the other nine |
+
+These numbers are for habits you’re still building. Something you already do every day, like brushing your teeth, doesn’t need a tracker.
+
+### What James Clear recommends
+
+Atomic Habits doesn’t set a number. On his site Clear does. In an article on why new habits fail, he says to work on no more than three at a time, and that he prefers one. Answering a reader on Goodreads, he recommends one at a time and says two or three only work if they’re really small.
+
+On tracking, he’s just as direct: it’s better to track one habit consistently than ten now and then.
+
+### What the research says
+
+Plans work best for one goal. Deciding when and where you’ll act is a well-tested way to follow through. Amy Dalton and Stephen Spiller tested what happens when people make those plans for several goals. The benefit generally didn’t carry over. Planning everything made people notice how hard it would all be, and their commitment fell.
+
+Habits take longer than you think. The median in the best-known study was 66 days, with a range of 18 to 254. Five new habits in January means five habits that all still need effort in February. There’s more in how long it takes to form a habit.
+
+### The study that disagrees
+
+A Stanford trial published in 2013 gave 200 inactive adults, aged 45 and over, telephone coaching on diet and exercise. One group changed both together, others changed one first. After a year, the group that did both at once was the most likely to meet the national guidelines for each.
+
+So two changes at once can work, and sometimes better. Those people had a coach calling every month, and the two changes belonged together. If you have that kind of support, or two habits that help each other, two is reasonable. On your own with five unrelated ones, it’s a different test.
+
+### Why slow is faster
+
+At about two months each, one habit at a time comes to five or six in a year. That sounds slow in January. Compare it with how many of last January’s list you still do.
+
+### How to pick the first one
+
+- Write down everything you want to change. Get the full list out of your head.
+
+- Ask which one makes the others easier. Sleep often does. So does a walk.
+
+- Check that it has a moment. If you can’t say what it comes after, choose another. See habit stacking.
+
+- Shrink it. Find the two-minute version for bad days.
+
+- Keep the rest on paper. They’re waiting their turn. You haven’t given up on them.
+
+The habit builder takes the one you picked through the rest.
+
+### When to add the next habit
+
+Add one when most of these are true:
+
+- You sometimes notice you’ve already done it.
+
+- Skipping it feels stranger than doing it.
+
+- You came back without a struggle after the last miss.
+
+- It has survived a trip, a cold or a bad week.
+
+If you’re adding a second because the first is boring, wait. Boring is what a habit feels like shortly before it stops needing you.
+
+### Signs you’re tracking too many
+
+- Filling in the tracker has become a task of its own.
+
+- You do the easy ones and skip the one you care about.
+
+- One bad day leaves six empty boxes, and you’d rather not look.
+
+The fix is to choose one and put the others away for two months. Coming back after a miss is also much easier with one habit than with six.
+
+### How Ply handles it
+
+We make Ply, and it takes a firm view: three habits at most, starting with one. The next slot opens when a habit graduates, which means it has passed 60 votes and you’ve rated it automatic two weeks running. The limit is the same whether or not you pay. If you want to log ten things a day, a different tracker will suit you better.
+
+Sources:
+- Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
+- Clear, J. 5 common mistakes that cause new habits to fail. jamesclear.com. https://jamesclear.com/habits-fail
+- Clear, J. Answer to “How many habits can you work on at once?” Goodreads. https://www.goodreads.com/questions/1449588-how-many-habits-can-you-work-on-at-once
+- Clear, J. The ultimate habit tracker guide. jamesclear.com. https://jamesclear.com/habit-tracker
+- Dalton, A. N., & Spiller, S. A. (2012). Too much of a good thing: the benefits of implementation intentions depend on the number of goals. Journal of Consumer Research, 39(3), 600–614. https://doi.org/10.1086/664500
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40, 998–1009. https://doi.org/10.1002/ejsp.674
+- King, A. C., Castro, C. M., Buman, M. P., Hekler, E. B., Urizar, G. G., & Ahn, D. K. (2013). Behavioral impacts of sequentially versus simultaneously delivered dietary plus physical activity interventions: the CALM trial. Annals of Behavioral Medicine, 46(2), 157–168. https://doi.org/10.1007/s12160-013-9501-y
+
+## A Streaks app alternative, compared fairly
+
+Source: https://chaitanyashahare.com/ply/alternatives/streaks/ (updated 2026-12-27)
+
+Ply is an alternative to Streaks for people who keep quitting after a broken streak. It has no streak count, holds three habits at most and asks you to write why. Streaks is the better choice if a chain motivates you, or if you want more habits, Apple Health, iPad or Mac. Ply isn’t out yet. It’s coming to the App Store.
+
+We make Ply, so weigh this accordingly. What we say about Streaks comes from its own website and US App Store page, read on December 27, 2026. We link to both under Sources.
+
+### Ply and Streaks side by side
+
+|  | Ply | Streaks |
+|---|---|---|
+| What it counts | Votes: every check-in adds one | Your current streak and best streak, with completion rates |
+| After a missed day | The total stays. The day shows as a gap | The streak goes back to zero, unless the day is skipped, off, or covered by the 2-Day Rule |
+| How many | Three at most, starting with one | Up to 24 tasks |
+| A small effort | Showed up counts the same as Did it | You set the target for each task |
+| Days | Every day, with pauses | Every day, chosen days, or a number of times a week, month or year |
+| Breaking bad habits | No | Yes, with negative tasks |
+| Apple Health | No | Yes, tasks can complete themselves |
+| Devices | iPhone and Apple Watch | iPhone, iPad, Apple Watch, Mac and Apple Vision Pro |
+| Sync | No iCloud sync in 1.0. Export and restore by file | iCloud |
+| Price in the US | Free. Optional extras are $19.99 a year or $39.99 for a lifetime | $5.99 once, with no subscription |
+| Usage data | Anonymous usage events and crash reports, with a switch to turn them off | Crash data only, according to its App Store label |
+
+### What Streaks does better
+
+Quite a lot. It has won an Apple Design Award, and it does many things Ply doesn’t try to do. A run recorded in Apple Health can tick itself off. You can time a task, share one with a friend, or track something you want to stop. It runs on nearly every Apple device you own for a single payment.
+
+It’s also more forgiving than the name suggests. Days off never count as missed. You can pause a task for a vacation. An optional 2-Day Rule, for tasks set to days of the week, keeps your streak alive after one missed day, as long as you do the task the next day. If the only thing bothering you about Streaks is losing a chain to one bad Tuesday, turn that on before you switch to anything.
+
+### Where Ply is different
+
+There’s no chain to lose. Streaks softens the break. Ply leaves the streak out. Forty votes and three gaps is still forty votes. Research on broken streaks found that people are less likely to continue after seeing one, and we go through it in habit tracking without streaks.
+
+It asks what went wrong. One gap passes quietly. Two in a row open a short check: you forgot, it was too hard, there was no time. Each answer comes with one fix. The idea is never miss twice, from chapter 16 of Atomic Habits.
+
+It’s about who you’re becoming. Each habit belongs to an identity, such as reader or runner, and you write why it matters. Your words come back later, when you’re about to skip and when the habit is done.
+
+Habits finish. Past 60 votes, Ply asks each week whether the habit happened without thinking. Two weeks of yes and it can graduate, which opens the next slot. Ply explains its limit in how many habits you should track.
+
+### Which one should you choose?
+
+Choose Streaks if a growing number gets you moving, you track more than three things, your habits fall on certain days of the week, or you want Health, iPad or Mac.
+Choose Ply if you’ve quit a tracker the day after a streak broke, you want to work on one to three daily habits, and you’d like to be reminded why you started.
+
+If Streaks is working for you, keep it. A tracker you still open is worth more than a new one.
+
+### Moving from Streaks to Ply
+
+Ply can’t import from Streaks. Streaks can export your history as a CSV file, so you can keep that record. Then bring over one habit, the one you care about most, and start its count from today. The practice you’ve already had still helps, and Ply lets you graduate a habit by how automatic it feels once you pass 60 votes.
+
+Sources:
+- Streaks, official site. https://streaks.app/
+- Streaks on the US App Store. https://apps.apple.com/us/app/streaks/id963034692
+- Streaks support: devices, price, number of habits. https://streaks.app/support/
+- Streaks help: task days and frequency. https://streaks.app/help/task-frequency/
+- Streaks help: 2-Day Rule. https://streaks.app/help/n-day-rule/
+- Streaks help: vacation mode. https://streaks.app/help/vacation-mode/
+- Streaks help: export task data. https://streaks.app/help/export-task-data/
+- Silverman, J., & Barasch, A. (2023). On or off track: how (broken) streaks affect consumer decisions. Journal of Consumer Research, 49(6), 1095–1117. https://doi.org/10.1093/jcr/ucac029

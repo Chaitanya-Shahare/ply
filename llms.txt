@@ -20,6 +20,8 @@
 - [Habit stacking](https://chaitanyashahare.com/ply/learn/habit-stacking/): Habit stacking attaches a new habit to one you already do: after I [current habit], I will [new habit]. 20 examples, a template, and how to fix a weak stack.
 - [How long to form a habit](https://chaitanyashahare.com/ply/learn/how-long-to-form-a-habit/): About two months is typical, but one study’s range ran from 18 to 254 days. What the 66-day figure measured, what newer research adds, and what speeds it up.
 - [Tracking without streaks](https://chaitanyashahare.com/ply/learn/habit-tracker-without-streaks/): Streaks motivate until they break. What research says about broken streaks, the never-miss-twice rule, and four things a habit tracker can count instead.
+- [Never miss twice](https://chaitanyashahare.com/ply/learn/never-miss-twice/): Never miss twice means one skipped day is fine and the next one matters. Where the rule comes from, what the research supports, and 10 comeback versions.
+- [How many habits to track](https://chaitanyashahare.com/ply/learn/how-many-habits/): Start with one new habit, and keep it to three at most. What James Clear recommends, what studies found (including one that disagrees), and when to add more.
 
 ## Tools
 
@@ -28,6 +30,7 @@
 ## About Ply
 
 - [Ply and Atomic Habits](https://chaitanyashahare.com/ply/atomic-habits-app/): How each idea in the book appears in the app, and how Ply differs from Atoms.
+- [Ply and Streaks](https://chaitanyashahare.com/ply/alternatives/streaks/): Looking for a Streaks app alternative? How Ply and Streaks compare on missed days, number of habits, price, devices and privacy, and when to choose Streaks.
 - [Support](https://chaitanyashahare.com/ply/support/): Help and contact.
 - [Privacy policy](https://chaitanyashahare.com/ply/privacy/): What is collected, and how to turn it off.
 - [Terms of use](https://chaitanyashahare.com/ply/terms/): License, the yearly plan, the free trial and refunds.
@@ -35,4 +38,4 @@
 
 ## Optional
 
-- [Full text](https://chaitanyashahare.com/ply/llms-full.txt): All five guides and the FAQ in one file.
+- [Full text](https://chaitanyashahare.com/ply/llms-full.txt): All the guides, the comparison with Streaks and the FAQ in one file.
