@@ -3,7 +3,7 @@
 > Ply is a minimal habit tracker for iPhone and Apple Watch with three rules: three habits at most, no streaks, and you write why. Every check-in is a vote for who you want to become. Built on ideas from Atomic Habits by James Clear. Not affiliated with him.
 
 - Platforms: iPhone (iOS 18 or later) and Apple Watch (watchOS 11 or later). No Android or web version.
-- Status: coming to the App Store (as of 2026-12-24).
+- Status: on the App Store since 2026-12-29: https://apps.apple.com/app/ply-minimal-habit-tracker/id6852620979
 - App Store name: Ply: Minimal Habit Tracker. Subtitle: Build 3 habits. No streaks.
 - Price: free. Up to three habits, votes, cues, widgets, the Watch app and export to JSON or CSV stay free. No ads.
 - Ply Keep (optional): $19.99 a year after a 30-day free trial, renews until canceled, or $39.99 for a lifetime. US prices, as of 2026-12-24. Adds pearl finishes, a yearly letter and your history as a PDF book.
@@ -596,7 +596,7 @@ Sources:
 
 Source: https://chaitanyashahare.com/ply/alternatives/streaks/ (updated 2026-12-27)
 
-Ply is an alternative to Streaks for people who keep quitting after a broken streak. It has no streak count, holds three habits at most and asks you to write why. Streaks is the better choice if a chain motivates you, or if you want more habits, Apple Health, iPad or Mac. Ply isn’t out yet. It’s coming to the App Store.
+Ply is an alternative to Streaks for people who keep quitting after a broken streak. It has no streak count, holds three habits at most and asks you to write why. Streaks is the better choice if a chain motivates you, or if you want more habits, Apple Health, iPad or Mac.
 
 We make Ply, so weigh this accordingly. What we say about Streaks comes from its own website and US App Store page, read on December 27, 2026. We link to both under Sources.
 

@@ -9,6 +9,7 @@ Ply is a habit app with three rules: three habits at most, no streaks, you write
 App Store name
 Ply: Minimal Habit Tracker
 Build 3 habits. No streaks.
+https://apps.apple.com/app/ply-minimal-habit-tracker/id6852620979
 
 Name
 Ply, rhymes with fly. To ply is to work at something steadily. A ply is one thin layer. Three-ply holds three strands.
