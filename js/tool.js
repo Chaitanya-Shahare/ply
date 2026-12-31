@@ -80,7 +80,7 @@
     if (k) { ok.textContent = ''; return draw(); }
     if (b.dataset.act === 'print') return print();
     const link = b.dataset.act === 'link';
-    const url = location.href.split('#')[0] + '#' + new URLSearchParams(Object.entries(f).map(([n, el]) => [n, el.value]));
+    const url = location.origin + location.pathname + '#' + new URLSearchParams(Object.entries(f).map(([n, el]) => [n, el.value]));
     try { await navigator.clipboard.writeText(link ? url : text()); ok.textContent = link ? 'Link copied. Anyone with it can read your plan.' : 'Plan copied.'; }
     catch { ok.textContent = 'Your browser blocked copying. Select the plan and copy it instead.'; }
   });
